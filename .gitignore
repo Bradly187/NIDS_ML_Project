@@ -21,3 +21,6 @@ Thumbs.db
 
 # Kiro
 .kiro/
+
+# Large files exceeding GitHub 100MB limit
+data/processed/X_train.npy
