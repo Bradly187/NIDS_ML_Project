@@ -1,0 +1,34 @@
+{
+  "classical_svm": {
+    "accuracy": 0.785,
+    "precision": 0.961038961038961,
+    "recall": 0.6491228070175439,
+    "f1": 0.774869109947644
+  },
+  "classical_mlp": {
+    "accuracy": 0.805,
+    "precision": 0.9746835443037974,
+    "recall": 0.6754385964912281,
+    "f1": 0.7979274611398963
+  },
+  "braket_vqc_local": {
+    "accuracy": 0.775,
+    "precision": 0.9726027397260274,
+    "recall": 0.6228070175438597,
+    "f1": 0.7593582887700535
+  },
+  "config": {
+    "n_qubits": 6,
+    "n_layers": 3,
+    "train_size": 500,
+    "test_size": 200,
+    "epochs": 30,
+    "batch_size": 25,
+    "learning_rate": 0.1,
+    "pca_variance_explained": 0.8161066977718471,
+    "train_time_seconds": 1541.5,
+    "encoding": "AngleEmbedding (RY)",
+    "ansatz": "StronglyEntanglingLayers",
+    "backend": "braket.local.qubit"
+  }
+}

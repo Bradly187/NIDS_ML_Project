@@ -1,0 +1,49 @@
+{
+  "experiment": "qpu_comparison",
+  "timestamp": "2026-05-08T03:20:13.594927+00:00",
+  "config": {
+    "n_qubits": 6,
+    "n_layers": 3,
+    "train_size": 500,
+    "test_size": 200,
+    "epochs": 30,
+    "batch_size": 25,
+    "learning_rate": 0.1,
+    "pca_variance_explained": 0.8161066977718471,
+    "encoding": "AngleEmbedding (RY)",
+    "ansatz": "StronglyEntanglingLayers",
+    "random_seed": 42
+  },
+  "results": [
+    {
+      "model_name": "VQC",
+      "backend": "local_simulator",
+      "n_qubits": 6,
+      "circuit_depth": 6,
+      "transpiled_gate_count": null,
+      "train_size": 500,
+      "test_size": 200,
+      "accuracy": 0.23,
+      "precision": 0.34375,
+      "recall": 0.38596491228070173,
+      "f1": 0.36363636363636365,
+      "train_time_seconds": 0.3070536000013817,
+      "inference_time_seconds": 1.1221645999994507,
+      "total_cost_usd": 0.0,
+      "shots_used": 0,
+      "confidence_interval": null,
+      "hyperparameters": {
+        "n_layers": 3,
+        "n_qubits": 6,
+        "epochs": 30,
+        "batch_size": 25,
+        "learning_rate": 0.1
+      }
+    }
+  ],
+  "cost_summary": {
+    "by_vendor": {},
+    "by_experiment": {},
+    "total_spent": 0
+  }
+}

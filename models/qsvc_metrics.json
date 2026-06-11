@@ -1,0 +1,78 @@
+{
+  "experiment": "quantum_kernel_qsvc",
+  "timestamp": "2026-05-09T19:50:38.340103+00:00",
+  "config": {
+    "n_qubits": 6,
+    "reps": 2,
+    "entanglement": "linear",
+    "train_size": 200,
+    "test_size": 100,
+    "pca_variance_explained": 0.9149702399942108,
+    "kernel_type": "ZZFeatureMap_fidelity",
+    "psd_correction": true,
+    "random_seed": 42
+  },
+  "results": [
+    {
+      "model_name": "QSVC",
+      "backend": "local_simulator",
+      "n_qubits": 6,
+      "circuit_depth": 4,
+      "transpiled_gate_count": null,
+      "train_size": 200,
+      "test_size": 100,
+      "accuracy": 0.69,
+      "precision": 0.9642857142857143,
+      "recall": 0.47368421052631576,
+      "f1": 0.6352941176470588,
+      "train_time_seconds": 196.57869480000227,
+      "inference_time_seconds": 0.00015780000103404745,
+      "total_cost_usd": 0.0,
+      "shots_used": 0,
+      "confidence_interval": null,
+      "hyperparameters": {
+        "n_qubits": 6,
+        "reps": 2,
+        "entanglement": "linear",
+        "kernel_type": "ZZFeatureMap_fidelity",
+        "svc_C": 1.0,
+        "psd_correction": true
+      }
+    },
+    {
+      "model_name": "Classical_RBF_SVM",
+      "backend": "sklearn",
+      "n_qubits": null,
+      "circuit_depth": null,
+      "transpiled_gate_count": null,
+      "train_size": 200,
+      "test_size": 100,
+      "accuracy": 0.76,
+      "precision": 1.0,
+      "recall": 0.5789473684210527,
+      "f1": 0.7333333333333333,
+      "train_time_seconds": 0.0008325000017066486,
+      "inference_time_seconds": 0.00026989999969373457,
+      "total_cost_usd": 0.0,
+      "shots_used": 0,
+      "confidence_interval": null,
+      "hyperparameters": {
+        "kernel": "rbf",
+        "C": 1.0,
+        "gamma": "scale"
+      }
+    }
+  ],
+  "timing": {
+    "kernel_train_matrix_seconds": 99.60542540000097,
+    "kernel_test_matrix_seconds": 96.9711755999997,
+    "qsvc_train_seconds": 0.0020938000016030855,
+    "qsvc_inference_seconds": 0.00015780000103404745,
+    "classical_train_seconds": 0.0008325000017066486,
+    "classical_inference_seconds": 0.00026989999969373457
+  },
+  "cost_summary": {
+    "total_usd": 0.0,
+    "note": "Local simulator only \u2014 no QPU costs"
+  }
+}
